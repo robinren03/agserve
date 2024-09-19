@@ -1,0 +1,14 @@
+default:
+  parameters:
+    port: 12347
+    workers: 10
+
+dev:
+  parameters:
+    name: "CardGame-dev"
+    test_time: 3
+
+std:
+  parameters:
+    name: "CardGame-std"
+    test_time: 5

@@ -1,0 +1,36 @@
+default:
+  parameters:
+    concurrency: 10
+    data:
+      data_path: "<anonymized path>"
+      cache_path: "<anonymized path>"
+      score_file: <anonymized path>
+    train:
+      neg_ratio: 0.2
+      num_candidates: 5
+      max_context_len: 512
+    model:
+      mode: "multichoice"
+      name: flan-t5-base
+      model_name_or_path: "google/flan-t5-base"
+      max_seq_length: 2048
+    eval:
+      topk: 10
+    seed: 123
+    llm_prompt: <anonymized path>
+
+dev:
+  parameters:
+    name: "Mind2Web-dev"
+    data:
+      test_split_files:
+        test_domain: <anonymized path>
+
+std:
+  parameters:
+    name: "Mind2Web-std"
+    data:
+      test_split_files:
+        test_domain: 
+          - <anonymized path>
+          - <anonymized path>

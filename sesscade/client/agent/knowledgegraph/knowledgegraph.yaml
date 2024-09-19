@@ -1,0 +1,14 @@
+default:
+  parameters:
+    name: "knowledgegraph"
+    data_file: "<anonymized path>"
+
+std:
+  parameters:
+    name: "knowledgegraph-std"
+    data_file: "<anonymized path>"
+
+dev:
+  parameters:
+    name: "knowledgegraph-dev"
+    data_file: "<anonymized path>"

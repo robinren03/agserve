@@ -1,0 +1,17 @@
+default:
+  parameters:
+    data_path: '<anonymized path>'
+    prompts_path: '/<anonymized path>'
+    config_path: '<anonymized path>'
+    data_config_path: '<anonymized path>'
+    name: 'alfworld-dev'
+
+dev:
+  parameters:
+    split: 'dev'
+    name: 'alfworld-dev'
+
+std:
+  parameters:
+    split: 'std'
+    name: 'alfworld-std'
